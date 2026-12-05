@@ -1,0 +1,217 @@
+/* General page styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #26364a;
+    background-color: #f4f7fb;
+    line-height: 1.6;
+}
+
+/* Header and navigation */
+header {
+    background-color: #123b68;
+    color: white;
+    padding: 18px 24px;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main page layout */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.welcome {
+    background-color: #e2efff;
+    border-radius: 10px;
+    padding: 30px;
+    border-left: 5px solid #2878c7;
+}
+
+.welcome h2 {
+    color: #123b68;
+    margin-top: 0;
+}
+
+.section-title {
+    text-align: center;
+    color: #123b68;
+    margin-top: 32px;
+}
+
+.language-cards {
+    display: flex;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1;
+    text-align: center;
+    padding: 24px;
+    border-radius: 10px;
+    background-color: white;
+    border: 1px solid #d7e2ef;
+    box-shadow: 0 3px 10px rgba(20, 50, 80, 0.08);
+}
+
+.card img {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+}
+
+.card h3 {
+    color: #123b68;
+    margin: 8px 0;
+}
+
+.button {
+    display: inline-block;
+    background-color: #176fc1;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.button:hover {
+    background-color: #0e4f8d;
+}
+
+/* Individual language pages */
+.language-page {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(20, 50, 80, 0.07);
+}
+
+.language-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.language-intro h2 {
+    color: #123b68;
+    font-size: 34px;
+    margin: 0;
+}
+
+.tagline {
+    color: #176fc1;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.language-image {
+    width: 190px;
+    max-width: 35%;
+    height: auto;
+    object-fit: contain;
+}
+
+.details,
+.code-section,
+.why-section {
+    margin-top: 28px;
+}
+
+.details h3,
+.code-section h3,
+.why-section h3 {
+    color: #123b68;
+}
+
+.details li {
+    margin-bottom: 8px;
+}
+
+pre {
+    background-color: #172536;
+    color: #f4f7fb;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #176fc1;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #123b68;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 35px;
+}
+
+/* Adjust the layout for smaller screens */
+@media (max-width: 700px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .language-cards {
+        flex-direction: column;
+    }
+
+    .language-intro {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .language-image {
+        max-width: 60%;
+    }
+}

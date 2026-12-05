@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+<rect width="220" height="220" rx="24" fill="#eef6ff"/>
+<path d="M108 28 C74 28 68 43 68 66 L68 88 L119 88 L119 99 L53 99 C34 99 27 114 27 135 C27 157 38 169 59 169 L78 169 L78 148 C78 130 91 117 110 117 L151 117 C169 117 181 103 181 85 L181 66 C181 42 163 28 137 28 Z" fill="#3478b8"/>
+<circle cx="91" cy="49" r="5" fill="white"/>
+<path d="M112 192 C146 192 152 177 152 154 L152 132 L101 132 L101 121 L167 121 C186 121 193 106 193 85 C193 63 182 51 161 51 L142 51 L142 72 C142 90 129 103 110 103 L69 103 C51 103 39 117 39 135 L39 154 C39 178 57 192 83 192 Z" fill="#f0c43b"/>
+<circle cx="129" cy="171" r="5" fill="white"/>
+<text x="110" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#26364a">PYTHON</text>
+</svg>
